@@ -19,4 +19,18 @@ members = [
 [tool.uv.sources]
 llm-sdk = { workspace = true }
 
+[tool.mypy]
+mypy_path = "llm_sdk"
+exclude = ["^llm_sdk/"]
+
+[[tool.mypy.overrides]]
+module = ["llm_sdk", "llm_sdk.*"]
+follow_imports = "silent"
+
+[dependency-groups]
+dev = [
+    "flake8>=7.5.0",
+    "mypy>=2.4.1",
+]
+
 
