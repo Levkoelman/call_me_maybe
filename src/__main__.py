@@ -14,8 +14,8 @@ def main() -> None:
     }
     prompts: list[str] = []
     function_text = create_function_text(definitions)
-    for prompt in prompt_entries:
-        new_prompt = create_prompt(prompt.prompt, function_text)
+    for entry in prompt_entries:
+        new_prompt = create_prompt(entry.prompt, function_text)
         prompts.append(new_prompt)
     function_names = [definition.name for definition in definitions]
     model = Small_LLM_Model()
