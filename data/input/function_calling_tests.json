@@ -1,9 +1,15 @@
 [
   {
-    "prompt": "What is the sum of 2 and 3?"
+    "prompt": "What is the sum of 5.4 and 3.4?"
   },
   {
     "prompt": "What is the sum of 265 and 345?"
+  },
+  {
+    "prompt": "Turn on dark mode"
+  },
+  {
+    "prompt": "Disable dark mode"
   },
   {
     "prompt": "Greet shrek"

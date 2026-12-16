@@ -15,6 +15,15 @@
     }
   },
   {
+  "name": "fn_format_name",
+  "description": "Format a person's name, optionally in uppercase.",
+  "parameters": {
+    "name": {"type": "string"},
+    "uppercase": {"type": "boolean"}
+  },
+  "returns": {"type": "string"}
+  },
+  {
     "name": "fn_greet",
     "description": "Generate a greeting message for a person by name.",
     "parameters": {
@@ -25,6 +34,14 @@
     "returns": {
       "type": "string"
     }
+  },
+  {
+  "name": "fn_set_dark_mode",
+  "description": "Turn dark mode on or off.",
+  "parameters": {
+    "enabled": {"type": "boolean"}
+  },
+  "returns": {"type": "boolean"}
   },
   {
     "name": "fn_reverse_string",
